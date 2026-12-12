@@ -98,8 +98,8 @@ async function processFileUpload(context, formdata = null) {
     const urlParamChannelName = url.searchParams.get('channelName');
 
     // 获取IP地址
-    const uploadIp = getUploadIp(request);
-    const ipAddress = await getIPAddress(context.env, uploadIp, context.securityConfig);
+    // const uploadIp = getUploadIp(request);
+    // const ipAddress = await getIPAddress(context.env, uploadIp, context.securityConfig);
 
     // 获取上传文件夹路径
     let uploadFolder = url.searchParams.get('uploadFolder') || '';
@@ -184,8 +184,8 @@ async function processFileUpload(context, formdata = null) {
         FileType: fileType,
         FileSize: fileSize,
         FileSizeBytes: fileSizeBytes,
-        UploadIP: uploadIp,
-        UploadAddress: ipAddress,
+        // UploadIP: uploadIp,
+        // UploadAddress: ipAddress,
         ListType: "None",
         TimeStamp: time,
         Label: "None",
